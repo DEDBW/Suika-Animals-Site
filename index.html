@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suika Animals — Отключение обязательной рекламы</title>
+    <meta
+      name="description"
+      content="Официальная страница мобильной игры Suika Animals. Описание услуги отключения обязательной рекламы, тарифы, условия оплаты и возврата, публичная оферта и контакты."
+    />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Rubik:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-top: #fbf4e6;
+        --bg-mid: #f4e6ce;
+        --bg-bot: #ead4b4;
+        --card: #fffdf8;
+        --card-soft: #faf2e3;
+        --border: #dccab0;
+        --shadow-line: #d1bc9c;
+        --text: #3f2818;
+        --muted: #785a40;
+        --amber: #d9822b;
+        --amber-dark: #a65c11;
+        --gold-top: #fff7df;
+        --gold-bot: #f8df9f;
+        --gold-border: #d9932c;
+        --gold-shadow: #c27d1c;
+        --green: #3a7c45;
+        --green-bg: #e3f2e5;
+        --red: #d94d3b;
+        --todo-bg: #ffe9d6;
+        --todo-border: #d9822b;
+        --todo-text: #8c3d00;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        color: var(--text);
+        background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 55%, var(--bg-bot) 100%);
+        line-height: 1.55;
+        min-height: 100vh;
+      }
+
+      h1, h2, h3, .font-display {
+        font-family: 'Rubik', 'Nunito', system-ui, sans-serif;
+        margin: 0;
+      }
+
+      a {
+        color: var(--amber-dark);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .wrap {
+        width: 100%;
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+
+      /* Header */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(251, 244, 230, 0.92);
+        backdrop-filter: blur(8px);
+        border-bottom: 1.5px solid var(--border);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 0;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--text);
+        font-weight: 900;
+        font-size: 18px;
+      }
+
+      .brand img {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        border: 1.5px solid var(--border);
+        box-shadow: 0 2px 0 var(--shadow-line);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+        font-size: 14px;
+        font-weight: 800;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+      }
+
+      .nav-links a:hover {
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      /* Cards */
+      .card {
+        background: var(--card);
+        border: 1.5px solid var(--border);
+        border-radius: 24px;
+        box-shadow: 0 3px 0 var(--shadow-line), 0 10px 24px rgba(84, 53, 25, 0.06);
+        padding: 24px;
+      }
+
+      /* Hero */
+      .hero {
+        padding: 36px 0 22px;
+      }
+
+      .hero-card {
+        display: grid;
+        grid-template-columns: 112px 1fr;
+        gap: 22px;
+        align-items: center;
+      }
+
+      .hero-icon {
+        width: 112px;
+        height: 112px;
+        border-radius: 26px;
+        border: 2px solid var(--border);
+        box-shadow: 0 4px 0 var(--shadow-line);
+        object-fit: cover;
+      }
+
+      .badge {
+        display: inline-block;
+        background: var(--card-soft);
+        border: 1px solid var(--border);
+        color: var(--amber-dark);
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+        line-height: 1.15;
+        font-weight: 900;
+        margin-bottom: 10px;
+      }
+
+      .hero p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      /* Sections */
+      section {
+        padding: 18px 0;
+      }
+
+      .section-title {
+        font-size: 22px;
+        font-weight: 900;
+        margin-bottom: 6px;
+      }
+
+      .section-subtitle {
+        margin: 0 0 16px;
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      /* Pricing */
+      .plans {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+
+      .plan {
+        position: relative;
+        background: var(--card);
+        border: 2px solid var(--border);
+        border-radius: 22px;
+        box-shadow: 0 3.5px 0 var(--shadow-line);
+        padding: 20px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .plan.featured {
+        background: linear-gradient(180deg, var(--gold-top) 0%, var(--gold-bot) 100%);
+        border-color: var(--gold-border);
+        box-shadow: 0 4px 0 var(--gold-shadow);
+      }
+
+      .plan-tag {
+        position: absolute;
+        top: -11px;
+        right: 16px;
+        background: var(--red);
+        color: #fff;
+        font-family: 'Rubik', sans-serif;
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        padding: 3px 10px;
+        border-radius: 999px;
+      }
+
+      .plan-name {
+        font-family: 'Rubik', sans-serif;
+        font-size: 17px;
+        font-weight: 800;
+      }
+
+      .plan-price {
+        font-family: 'Rubik', sans-serif;
+        font-size: 32px;
+        font-weight: 900;
+        line-height: 1.05;
+        color: var(--text);
+      }
+
+      .plan-desc {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--muted);
+        margin: 0;
+        flex: 1;
+      }
+
+      .plan.featured .plan-desc {
+        color: #7c4d14;
+      }
+
+      .plan-note {
+        font-size: 11px;
+        font-weight: 800;
+        color: var(--green);
+        background: var(--green-bg);
+        display: inline-block;
+        padding: 4px 9px;
+        border-radius: 10px;
+        align-self: flex-start;
+      }
+
+      .plan.featured .plan-note {
+        background: #4f3422;
+        color: #fffdf8;
+      }
+
+      .features {
+        list-style: none;
+        padding: 0;
+        margin: 14px 0 0;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+
+      .features li {
+        background: var(--card-soft);
+        border: 1px solid #eadcc6;
+        border-radius: 14px;
+        padding: 10px 12px;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .features li strong {
+        color: var(--text);
+      }
+
+      /* Two column info */
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+
+      .info-list {
+        margin: 8px 0 0;
+        padding-left: 18px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .info-list li + li {
+        margin-top: 6px;
+      }
+
+      /* Legal blocks */
+      details.legal {
+        background: var(--card);
+        border: 1.5px solid var(--border);
+        border-radius: 20px;
+        box-shadow: 0 2.5px 0 var(--shadow-line);
+        padding: 16px 20px;
+        margin-top: 12px;
+      }
+
+      details.legal summary {
+        font-family: 'Rubik', sans-serif;
+        font-size: 16px;
+        font-weight: 800;
+        cursor: pointer;
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      details.legal summary::after {
+        content: '+';
+        font-size: 20px;
+        color: var(--amber-dark);
+      }
+
+      details.legal[open] summary::after {
+        content: '−';
+      }
+
+      .legal-body {
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid #efe3cf;
+        font-size: 13.5px;
+        color: #4f3825;
+      }
+
+      .legal-body h3 {
+        font-size: 14.5px;
+        margin: 14px 0 6px;
+        color: var(--text);
+      }
+
+      .legal-body p {
+        margin: 0 0 8px;
+      }
+
+      /* Placeholders to fill before publishing */
+      .todo {
+        background: var(--todo-bg);
+        border: 1px dashed var(--todo-border);
+        color: var(--todo-text);
+        padding: 1px 6px;
+        border-radius: 6px;
+        font-weight: 800;
+      }
+
+      .contacts-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin-top: 12px;
+      }
+
+      .contact-item {
+        background: var(--card-soft);
+        border: 1px solid #eadcc6;
+        border-radius: 16px;
+        padding: 12px 14px;
+        font-size: 13.5px;
+      }
+
+      .contact-label {
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+        margin-bottom: 3px;
+      }
+
+      footer {
+        padding: 26px 0 38px;
+        text-align: center;
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--muted);
+      }
+
+      @media (max-width: 720px) {
+        .hero-card {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+
+        .hero-icon {
+          margin: 0 auto;
+        }
+
+        .plans,
+        .features,
+        .grid-2,
+        .contacts-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero h1 {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#top">
+          <img src="./icon.png" alt="Иконка Suika Animals" />
+          <span>Suika Animals</span>
+        </a>
+        <nav class="nav-links" aria-label="Навигация">
+          <a href="#pricing">Тарифы</a>
+          <a href="#delivery">Условия</a>
+          <a href="#refund">Возврат</a>
+          <a href="#offer">Оферта</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="wrap">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="card hero-card">
+          <img class="hero-icon" src="./icon.png" alt="Suika Animals" />
+          <div>
+            <span class="badge">Мобильная игра для Android</span>
+            <h1>Suika Animals — отключение обязательной рекламы</h1>
+            <p>
+              Уютная головоломка со слиянием милых зверят — от Мышки до Манула.
+              На этой странице размещено описание цифровой услуги «Отключение обязательной рекламы»,
+              актуальные тарифы, условия оплаты, возврата, публичная оферта и контакты разработчика.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing">
+        <div class="card">
+          <h2 class="section-title">Тарифы: отключение обязательной рекламы</h2>
+          <p class="section-subtitle">
+            Оплата производится внутри приложения Suika Animals через защищённый платёжный сервис Robokassa.
+            Все тарифы — разовые платежи без скрытых подписок и автоматических списаний.
+          </p>
+
+          <div class="plans">
+            <div class="plan">
+              <div class="plan-name">На 3 дня</div>
+              <div class="plan-price">29 ₽</div>
+              <p class="plan-desc">
+                Отключение рекламного баннера внизу экрана и рекламы после проигрышей на 3 дня (72 часа).
+              </p>
+              <span class="plan-note">Без автосписаний</span>
+            </div>
+
+            <div class="plan">
+              <div class="plan-name">На неделю</div>
+              <div class="plan-price">49 ₽</div>
+              <p class="plan-desc">
+                Отключение рекламного баннера внизу экрана и рекламы после проигрышей на 7 дней (168 часов).
+              </p>
+              <span class="plan-note">Без автосписаний</span>
+            </div>
+
+            <div class="plan featured">
+              <span class="plan-tag">Выгодно</span>
+              <div class="plan-name">Навсегда</div>
+              <div class="plan-price">99 ₽</div>
+              <p class="plan-desc">
+                Постоянное отключение обязательного баннера и межстраничной рекламы после проигрышей.
+              </p>
+              <span class="plan-note">Разовый платёж</span>
+            </div>
+          </div>
+
+          <ul class="features">
+            <li><strong>Что отключается:</strong> нижний рекламный баннер и обязательная межстраничная реклама после проигрышей.</li>
+            <li><strong>Что остаётся по желанию:</strong> добровольная реклама за награды (дополнительные бустеры и «Второй шанс»).</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Delivery & Refund -->
+      <section id="delivery">
+        <div class="grid-2">
+          <div class="card">
+            <h2 class="section-title">Оплата и предоставление услуги</h2>
+            <ul class="info-list">
+              <li>Услуга предоставляется в электронном (цифровом) виде внутри мобильной игры <strong>Suika Animals</strong> (Android, пакет <code>com.suika.animalsmerge</code>).</li>
+              <li>Оплата принимается в рублях РФ через платёжный сервис <strong>Robokassa</strong> (банковские карты, СБП и другие доступные способы).</li>
+              <li>Физическая доставка не осуществляется — услуга активируется автоматически сразу после подтверждения оплаты (обычно в течение 1–5 минут).</li>
+              <li>После оплаты формируется электронный чек в соответствии с требованиями 54-ФЗ / НПД (направляется на e-mail, указанный при оплате).</li>
+              <li>При оплате тарифов на 3 дня или 7 дней автоматическое продление <strong>не подключается</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="card" id="refund">
+            <h2 class="section-title">Условия возврата и отказа</h2>
+            <ul class="info-list">
+              <li>Если оплата прошла, но отключение рекламы не активировалось в течение 15 минут, напишите в поддержку на <a href="mailto:mityaimorozov@gmail.com">mityaimorozov@gmail.com</a> — мы оперативно активируем услугу вручную или оформим возврат.</li>
+              <li>Запрос на возврат денежных средств за некачественно оказанную или неактивированную услугу можно направить на <a href="mailto:mityaimorozov@gmail.com">mityaimorozov@gmail.com</a> в течение 14 календарных дней с даты оплаты, указав дату, сумму и номер заказа (чек).</li>
+              <li>Возврат осуществляется тем же способом, которым была произведена оплата. Срок рассмотрения обращения — до 5 рабочих дней, срок зачисления банком — до 10 рабочих дней.</li>
+              <li>В соответствии с законодательством РФ, для надлежащим образом оказанных цифровых услуг (после фактической активации доступа в приложении) возврат возможен в случаях технических сбоев со стороны Исполнителя.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Legal documents -->
+      <section id="offer">
+        <details class="legal" open>
+          <summary>Публичная оферта</summary>
+          <div class="legal-body">
+            <p>
+              Настоящий документ является официальным предложением (публичной офертой) плательщика налога на профессиональный доход (самозанятого)
+              <strong>Худякова Дмитрия Руслановича</strong> (ИНН: <strong>745111061041</strong>),
+              далее именуемого «Исполнитель», заключить договор возмездного оказания цифровых услуг с любым дееспособным физическим лицом («Пользователь») на нижеследующих условиях.
+            </p>
+
+            <h3>1. Предмет договора</h3>
+            <p>
+              1.1. Исполнитель обязуется предоставить Пользователю цифровую услугу «Отключение обязательной рекламы» в мобильной игре «Suika Animals» на выбранный Пользователем срок (3 дня — 29 ₽, 7 дней — 49 ₽, бессрочно/навсегда — 99 ₽), а Пользователь обязуется оплатить услугу в соответствии с выбранным тарифом.
+            </p>
+            <p>
+              1.2. Под обязательной рекламой понимаются рекламный баннер в нижней части экрана и межстраничная реклама, показываемая после завершения игровой партии. Добровольная реклама за игровые награды (бустеры и «Второй шанс») не относится к обязательной и остаётся доступной по выбору Пользователя.
+            </p>
+
+            <h3>2. Порядок акцепта и оплаты</h3>
+            <p>
+              2.1. Акцептом оферты является успешная оплата выбранного тарифа через платёжный сервис Robokassa.
+            </p>
+            <p>
+              2.2. Все расчёты производятся в рублях РФ. Стоимость услуг указана на настоящей странице и внутри приложения. Автоматическое списание денежных средств (рекуррентные платежи) не применяется.
+            </p>
+
+            <h3>3. Порядок оказания услуг</h3>
+            <p>
+              3.1. Доступ к услуге активируется автоматически после получения Исполнителем подтверждения оплаты от платёжного сервиса Robokassa (как правило, в течение 1–5 минут).
+            </p>
+            <p>
+              3.2. По истечении оплаченного срока (для тарифов «На 3 дня» и «На неделю») показ обязательной рекламы возобновляется автоматически. Тариф «Навсегда» действует весь срок поддержки приложения Исполнителем.
+            </p>
+
+            <h3>4. Права, обязанности и возврат средств</h3>
+            <p>
+              4.1. При возникновении технических сбоев, препятствующих активации оплаченной услуги, Пользователь вправе обратиться на <a href="mailto:mityaimorozov@gmail.com">mityaimorozov@gmail.com</a>. Исполнитель обязуется восстановить доступ либо оформить возврат денежных средств.
+            </p>
+            <p>
+              4.2. Возврат денежных средств производится на ту же банковскую карту/счёт, с которого была выполнена оплата, после проверки обращения (до 5 рабочих дней).
+            </p>
+
+            <h3>5. Заключительные положения</h3>
+            <p>
+              5.1. Исполнитель вправе изменять условия оферты и тарифы с публикацией новой редакции на данной странице. Оплаченные ранее услуги сохраняются на условиях, действовавших в момент оплаты.
+            </p>
+            <p>
+              5.2. Все споры стороны стремятся урегулировать путём переговоров по электронной почте <a href="mailto:mityaimorozov@gmail.com">mityaimorozov@gmail.com</a>. При недостижении согласия спор подлежит рассмотрению в соответствии с законодательством Российской Федерации.
+            </p>
+            <p>Дата редакции: 20 декабря 2026 г.</p>
+          </div>
+        </details>
+
+        <details class="legal">
+          <summary>Политика конфиденциальности</summary>
+          <div class="legal-body">
+            <p>
+              Настоящая политика определяет порядок обработки данных пользователей игры «Suika Animals» и посетителей данного сайта.
+            </p>
+            <p>
+              <strong>Какие данные могут обрабатываться:</strong> адрес электронной почты (при направлении чека или обращении в поддержку), технический идентификатор заказа/установки для активации оплаченной услуги. Платёжные данные банковских карт обрабатываются непосредственно на защищённой стороне платёжного сервиса <strong>Robokassa</strong> и не передаются Исполнителю.
+            </p>
+            <p>
+              <strong>Цель обработки:</strong> исполнение договора оферты, активация услуги, направление фискального чека и ответы на обращения в службу поддержки.
+            </p>
+            <p>
+              <strong>Хранение и передача:</strong> данные не передаются третьим лицам, за исключением случаев, необходимых для проведения оплаты (Robokassa), формирования чека и исполнения требований законодательства РФ.
+            </p>
+            <p>
+              По вопросам обработки и удаления данных обращайтесь на <a href="mailto:mityaimorozov@gmail.com">mityaimorozov@gmail.com</a>.
+            </p>
+          </div>
+        </details>
+      </section>
+
+      <!-- Contacts & Requisites -->
+      <section id="contacts">
+        <div class="card">
+          <h2 class="section-title">Реквизиты и контакты</h2>
+          <p class="section-subtitle">
+            Официальные сведения об Исполнителе (плательщик налога на профессиональный доход) и контакты техподдержки.
+          </p>
+
+          <div class="contacts-grid">
+            <div class="contact-item">
+              <div class="contact-label">Исполнитель (самозанятый)</div>
+              <div><strong>Худяков Дмитрий Русланович</strong></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">ИНН</div>
+              <div><strong>745111061041</strong></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">Электронная почта поддержки</div>
+              <div><a href="mailto:mityaimorozov@gmail.com"><strong>mityaimorozov@gmail.com</strong></a></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">Приложение</div>
+              <div><strong>Suika Animals</strong> (Android, скоро в RuStore)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        © 2026 Suika Animals · Самозанятый Худяков Дмитрий Русланович · ИНН 745111061041 · Поддержка: <a href="mailto:mityaimorozov@gmail.com">mityaimorozov@gmail.com</a>
+      </div>
+    </footer>
+  </body>
+</html>
